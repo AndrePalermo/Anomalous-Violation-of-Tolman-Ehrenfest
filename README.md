@@ -1,4 +1,4 @@
-# Anomalous-Violation-of-Tolman-Ehrenfes
+# Anomalous-Violation-of-Tolman-Ehrenfest
 
 Repository associated to the paper:
 
